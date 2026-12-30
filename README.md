@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Nama | Andhika Rizky Sapitra |
+| Nama | Andhika Rizky Saputra |
 | NIM | 20240140070 |
 | Program Studi | Teknologi Informasi, Universitas Muhammadiyah Yogyakarta |
 | Mata Kuliah | Pengembangan Aplikasi Mobile 2026 |
